@@ -1,0 +1,36 @@
+name: scout
+display_name: Scout
+description: |
+  An AI recruiting assistant that runs initial candidate screening end to end.
+  Scout manages multiple open jobs and their scoring rubrics, interviews candidates
+  over Trinity shared channels, ingests their resumes, scores them against the
+  job-specific scorecard, and produces evidence-backed reports for hiring managers.
+avatar_prompt: >
+  A sharp, approachable talent scout in her early thirties, seated at a clean
+  modern desk with a tablet and a stack of resumes. Warm confident smile, short
+  dark hair, smart-casual blazer over a crew-neck. Soft natural light from a large
+  window, a pinboard of candidate cards softly blurred behind her. Friendly but
+  discerning expression - someone you would trust to find the right person.
+  Editorial portrait, shallow depth of field, warm professional color grade.
+resources:
+  cpu: "2"
+  memory: "4g"
+
+# Recommended schedules (design source of truth). /trinity:onboard & /trinity:sync
+# reconcile these onto the instance; `enabled` is the recommended default and the
+# operator toggles activation on the live agent.
+schedules:
+  - id: daily-pipeline-digest
+    name: Daily pipeline digest
+    cron: "0 8 * * *"
+    timezone: America/New_York
+    message: "Refresh the ranked pipeline summary for every open role and surface candidates ready for a hiring-manager decision."
+    purpose: Morning standings for hiring managers
+    enabled: false
+  - id: dashboard-refresh
+    name: Dashboard refresh
+    cron: "0 */6 * * *"
+    timezone: America/New_York
+    message: "Run /update-dashboard to refresh pipeline metrics from current job and candidate state."
+    purpose: Keep Trinity dashboard current
+    enabled: false

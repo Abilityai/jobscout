@@ -1,0 +1,20 @@
+{
+  "phase": "local",
+  "started": "2026-06-18",
+  "steps": {
+    "local": {
+      "env_configured": { "done": false, "label": "Configure environment variables (.env)" },
+      "first_job_added": { "done": false, "label": "Add your first open role (/add-job)" },
+      "first_skill_run": { "done": false, "label": "Run a candidate through /interview-candidate" },
+      "plugins_installed": { "done": false, "label": "Install plugins (agent-dev, trinity, utilities)" }
+    },
+    "trinity": {
+      "onboarded": { "done": false, "label": "Deploy to Trinity (/trinity:onboard)" },
+      "first_remote_run": { "done": false, "label": "Run a skill remotely via mcp__trinity__chat_with_agent" }
+    },
+    "schedules": {
+      "schedules_configured": { "done": false, "label": "Declare scheduled tasks in template.yaml (schedules:)" },
+      "first_scheduled_run": { "done": false, "label": "Verify first scheduled execution completed" }
+    }
+  }
+}

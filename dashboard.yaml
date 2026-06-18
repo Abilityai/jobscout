@@ -1,0 +1,64 @@
+title: "Scout - Recruiting Pipeline"
+refresh: 300
+updated: "2026-06-18"
+
+sections:
+  - title: "Status"
+    layout: grid
+    columns: 3
+    widgets:
+      - type: status
+        label: "Agent Status"
+        value: "Active"
+        color: green
+      - type: metric
+        label: "Open Roles"
+        value: "0"
+        description: "Jobs currently accepting candidates"
+      - type: metric
+        label: "Last Activity"
+        value: "-"
+        description: "Updated by /update-dashboard"
+
+  - title: "Pipeline"
+    layout: grid
+    columns: 4
+    widgets:
+      - type: metric
+        label: "Candidates In Progress"
+        value: "0"
+        description: "Interviewing or scoring"
+      - type: metric
+        label: "Interviewed"
+        value: "0"
+      - type: metric
+        label: "Scored"
+        value: "0"
+      - type: metric
+        label: "Awaiting Decision"
+        value: "0"
+        description: "Reported, not yet advanced or rejected"
+
+  - title: "Roles"
+    layout: list
+    widgets:
+      - type: list
+        title: "Open Roles & Candidate Counts"
+        items: []
+        max_items: 8
+
+  - title: "Recent Activity"
+    layout: list
+    widgets:
+      - type: list
+        title: "Latest Pipeline Events"
+        items: []
+        max_items: 5
+
+  - title: "Quick Links"
+    layout: list
+    widgets:
+      - type: link
+        label: "Trinity Dashboard"
+        url: "https://ability.ai"
+        external: true

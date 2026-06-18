@@ -1,0 +1,23 @@
+# Credentials - never commit
+.mcp.json
+.env
+*.pem
+*.key
+
+# Claude Code internals
+.claude/projects/
+.claude/statsig/
+.claude/todos/
+.claude/debug/
+
+# Candidate data - sensitive, never commit
+candidates/
+reports/
+
+# Runtime
+content/
+session-files/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
